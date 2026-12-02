@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/studio-banner.jpg" alt="YorkLog Studio · 四只橘色 Claude 交易研究工作室" width="100%">
+</p>
+
 # YorkLog · York笔记
 
 > **市场很吵，记点真东西。** · *Noisy markets. Honest logs.*
-> Built by York (13-year serial entrepreneur, Finance EMBA, non-programmer) with Claude over 341 architecture iterations — open-sourcing an end-to-end China A-share & global AI trading research platform: 0-LLM data cleaning, multi-agent Night Council (Mainline Review → Court → Overnight Sentinel), and a live intraday Claude trading desk inside deterministic risk floors.
+> Built by York (13-year serial entrepreneur, Finance EMBA, non-programmer) with Claude over **341 architecture iterations** — open-sourcing an end-to-end China A-share & global AI trading research platform: 280+ local 0-LLM cleaning jobs, Dragon/Core mainline clustering, multi-agent Night Council & Court, Overnight Sentinel, and a live intraday Claude trading desk locked inside deterministic risk floors.
 
-[![Live Market Pulse](https://img.shields.io/endpoint?url=https://yorklog.me/badges/market_temp.json&style=for-the-badge)](https://yorklog.me)
-[![Live Cockpit](https://img.shields.io/badge/Live_Cockpit-yorklog.me-FF784F?style=for-the-badge)](https://yorklog.me)
+[![Live Market Pulse](https://img.shields.io/endpoint?url=https://yorklog.me/badges/market_temp.json&style=for-the-badge)](https://yorklog.me/market)
+[![About & Live Site](https://img.shields.io/badge/Website-yorklog.me-FF784F?style=for-the-badge)](https://yorklog.me)
 [![AI Trading Lab](https://img.shields.io/badge/AI_Lab-yorklog.me%2Flab-38BDF8?style=for-the-badge)](https://yorklog.me/lab)
 
 ---
@@ -13,21 +17,42 @@
 
 | Repository | What's Inside | License |
 | :--- | :--- | :--- |
-| **[`YorkLog/claude-trading-desk`](https://github.com/YorkLog/claude-trading-desk)** | End-to-end A-Share AI Trading Research Platform · 1-Click Installer (`Claude Code` / `OpenCode` / `Antigravity`) · 8-Tool Starter MCP + Full `reference_engine/` (Live Intraday Desk, 0-LLM Data Cleaning & 5 Prod MCP Servers) · 20 Production Skill Packs | AGPL-3.0 + Commercial / CC BY-NC-SA 4.0 |
+| **[`YorkLog/claude-trading-desk`](https://github.com/YorkLog/claude-trading-desk)** | End-to-End A-Share AI Trading Research & Live Intraday Desk · 1-Click Installer (`Claude Code` / `OpenCode` / `Antigravity`) · 8-Tool Starter MCP + **115 Prod `reference_engine/` Modules** (Data Cleaning, Dragon/Core Clustering, 5 Prod MCP Servers, Live Intraday Desk) · 20 Production Skill Packs · 3 Books × 21 Short-Term Playbooks | AGPL-3.0 + Commercial / CC BY-NC-SA 4.0 |
 
-### Public Web Dashboard
+### Public Web Workbench (`yorklog.me`)
 
-- **今日盘面驾驶舱**：[https://yorklog.me](https://yorklog.me)（国家队 7 只宽基 ETF 净申购 · 隔夜美股传导 · 09:25 开盘历史统计 · 产业链轮动与龙虎榜生态）
-- **AI 交易实验站**：[https://yorklog.me/lab](https://yorklog.me/lab)（百万行十大口诀实证与自测墙 · 废案墓碑馆 · 架构演进日志）
-- **关于 York**：[https://yorklog.me/community](https://yorklog.me/community)
+- **关于 York · 首页**：[https://yorklog.me](https://yorklog.me)
+- **今日盘面驾驶舱**：[https://yorklog.me/market](https://yorklog.me/market)（国家队 7 只宽基 ETF 净申购 · 隔夜美股传导 · 09:25 开盘历史统计 · 产业链轮动与龙虎榜生态）
+- **AI 实验室**：[https://yorklog.me/lab](https://yorklog.me/lab)（24h 系统交互拆解 · 三本账 21 套短线龙头战法 · 百万行十大口诀自测墙 · 废案墓碑馆）
+- **盘面全维数据**：[https://yorklog.me/metrics](https://yorklog.me/metrics)（近两月真实动态走势曲线 · 半导体/CPO/国产算力/机器人核心赛道 20 日资金雷达）
 
 ---
 
-## ☕ 支持与边界
+## ☕ 请 York 和四只熬夜 Claude 喝杯咖啡
 
-- **Star 与较真**：代码、技能包和踩坑档案都摊在这儿，用得上就点颗 **Star**。觉得哪条规则或统计口径经不起推敲，直接开 [Issue](https://github.com/YorkLog/claude-trading-desk/issues/new/choose) 拿数据掰头——我更喜欢看反方证据，不喜欢听客套话。
-- **给算力和咖啡续电**：看板和代码免费开源，不过机器每天跑全市场清洗、后台四只橘色 Claude 日夜加班盯盘，算力和咖啡账单是真金白银在走。如果这里某段代码正好替你挡过一次回撤、或者省了半个月弯路，可以请工作室喝杯美式：[Patreon（海外）](https://www.patreon.com/YorkLog)（国内「爱发电」通道即将上线，届时同步挂这儿）；不打赏也照样用，各取所需。
-- **协议与交流**：代码采用 **GNU AGPL-3.0 + 商业双授权**，研究文档采用 **CC BY-NC-SA 4.0**。个人学习研究或合规开源使用直接拿去；如需进入闭源商业产品、量化桌面或付费课程，或者有真问题想切磋，发邮件：`yorkasure@gmail.com`。
+看板、全部 20 套投研 Skill、115 个生产参考模块和 5 大 MCP Server 都敞开免费放在这里——你完全可以白嫖到底。不过机器每天跑 280+ 项全市场清洗、后台四只橘色 Claude 日夜加班盯盘，算力和咖啡账单是真金白银在走。
+
+如果这里某段代码正好替你挡过一次回撤、或者省了半个月踩坑时间，顺手点颗 **Star**，或者请工作室喝杯冰美式给算力续电；觉得一般，关掉继续看盘就行。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>🇨🇳 国内赞助 · 爱发电（微信 / 支付宝）</strong><br><br>
+      <a href="https://afdian.com/a/yorklog"><img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/afdian-qr.png" width="190" alt="爱发电扫码赞助 YorkLog"></a><br><br>
+      <a href="https://afdian.com/a/yorklog"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5_%E5%9B%BD%E5%86%85%E8%B5%9E%E5%8A%A9-%E5%BE%AE%E4%BF%A1_%2F_%E6%94%AF%E4%BB%98%E5%AE%9D-946CE6?style=for-the-badge" alt="爱发电国内赞助"></a><br>
+      <sub>扫码或点击直达 · ￥19 冰美式 / ￥39 续 Token / ￥99 算力赞助 / 自选金额</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>🌍 海外赞助 · Patreon</strong><br><br>
+      <a href="https://www.patreon.com/YorkLog"><img src="https://img.shields.io/badge/Patreon-Support_YorkLog-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a><br><br>
+      <sub><a href="https://www.patreon.com/YorkLog">patreon.com/YorkLog</a></sub><br><br>
+      <hr>
+      <strong>💬 较真掰头与商业授权</strong><br>
+      <sub>觉得哪条统计口径或规则经不起推敲，直接去 <a href="https://github.com/YorkLog/claude-trading-desk/issues/new/choose">Issue</a> 拿数据掰头——我更喜欢看反方证据，不喜欢听客套话。</sub><br>
+      <sub>代码采用 <b>GNU AGPL-3.0 + 商业双授权</b>，研究文档采用 <b>CC BY-NC-SA 4.0</b>。闭源商业集成或硬核交流直邮：<code>yorkasure@gmail.com</code></sub>
+    </td>
+  </tr>
+</table>
 
 
 > *研究说明：本仓库分享的是多 Agent 交易研究工程框架、统计学防伪工具与历史实证方法论，仅供工程架构学习与研究参考，不构成任何证券投资建议。*
