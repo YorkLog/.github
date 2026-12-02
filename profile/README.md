@@ -25,9 +25,9 @@
 
 ---
 
-## Support, Sponsorship & Institutional Partnership
+## 支持、打赏与开源协议说明
 
-- **Star & Folklore Audit**: 如果这套统计防伪工具或 AI 防护栏帮你避开了隐蔽数据坑，欢迎点一颗 **Star**，或在 [Issues](https://github.com/YorkLog/claude-trading-desk/issues/new/choose) 提交你想用历史全样本求证的市场俗语。
-- **Voluntary Sponsorship**: 自愿赞助通道：[Patreon](https://www.patreon.com/YorkLog)（也可点击仓库顶部 **Sponsor** 按钮）。
-- **Commercial License & Institutional Collaboration**: 代码采用 **AGPL-3.0 + 商业双授权**；如需闭源商业授权、量化机构产品合作或企业级 AI 工作流架构咨询，请联系：`yorkasure@gmail.com`。
+- **点一颗 Star / 提 Issue**：如果这些技能包、MCP 工具或避坑文档对你有帮助，随手点一颗 **Star** 就是最大的鼓励；也欢迎在 [Issues](https://github.com/YorkLog/claude-trading-desk/issues/new/choose) 交流技术细节，或提交你想用历史全样本复算求证的市场俗语。
+- **自愿打赏（请喝咖啡）**：如果你觉得这套整理帮你省下了不少摸索和踩坑的时间，欢迎随缘请喝一杯咖啡：[Patreon（海外）](https://www.patreon.com/YorkLog)（国内「爱发电」主页即将上线，届时同步挂出）。仓库全部代码与技能永久开源可免费学习，打赏纯属自愿。
+- **开源与商业双授权**：代码采用 **GNU AGPL-3.0 + 商业双授权**，研究文档采用 **CC BY-NC-SA 4.0**。个人学习研究及遵循 AGPL 的开源项目可免费使用；如计划用于闭源商业部署、付费课程或有技术架构交流需求，欢迎邮件联系：`yorkasure@gmail.com`。
 
