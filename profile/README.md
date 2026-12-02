@@ -44,8 +44,8 @@
     </td>
     <td align="center" width="50%">
       <strong>🌍 海外赞助 · Patreon</strong><br><br>
-      <a href="https://www.patreon.com/YorkLog"><img src="https://img.shields.io/badge/Patreon-Support_YorkLog-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a><br><br>
-      <sub><a href="https://www.patreon.com/YorkLog">patreon.com/YorkLog</a></sub><br><br>
+      <a href="https://www.patreon.com/YorkLog/membership"><img src="https://img.shields.io/badge/Patreon-Support_YorkLog-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a><br><br>
+      <sub><a href="https://www.patreon.com/YorkLog/membership">patreon.com/YorkLog/membership</a> · $5 / $10 / $15 / $999 / $1,999</sub><br><br>
       <hr>
       <strong>💬 较真掰头与商业授权</strong><br>
       <sub>觉得哪条统计口径或规则经不起推敲，直接去 <a href="https://github.com/YorkLog/claude-trading-desk/issues/new/choose">Issue</a> 拿数据掰头——我更喜欢看反方证据，不喜欢听客套话。</sub><br>
