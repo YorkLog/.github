@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/banner.png" alt="YorkLog · 带一支 Claude 短线交易团队" width="100%">
+  <img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/banner.png" alt="YorkLog · 用 Claude 组一支短线交易团队" width="100%">
 </p>
 
 # YorkLog · York笔记
