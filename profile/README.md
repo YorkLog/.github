@@ -13,6 +13,10 @@
 
 ---
 
+### 🎬 最新视频 · Latest Video
+
+- **《Claude 交易室》第 1 集 · 7 个 AI 轮班盯 A 股** — [YouTube](https://youtu.be/qintzweOb04)（北京时间 2026-12-07 21:00 上线 · 2:37 动画 · AI engineering demo, not investment advice）· 国内 B站 / 抖音 / 小红书 / 视频号搜「York笔记」
+
 ### Open-Source Flagship
 
 | Repository | What's Inside | License |
