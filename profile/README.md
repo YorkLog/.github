@@ -1,42 +1,58 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/banner.png" alt="YorkLog · 用 Claude 组一支短线交易团队" width="100%">
+  <img src="https://raw.githubusercontent.com/YorkLog/.github/main/profile/banner.png" alt="York笔记 · 记点真东西。用 Claude 组一支短线交易团队" width="100%">
 </p>
 
-# YorkLog · York笔记
+# York笔记 · YorkLog
 
-> **记点真东西。** · *Log what's real.*
-> Built by York (13-year business owner, Finance EMBA, non-programmer) with Claude over **341 architecture iterations** — open-sourcing an end-to-end China A-share & global AI trading research platform: 280+ local 0-LLM cleaning jobs, Dragon/Core mainline clustering, multi-agent Night Council & Court, Overnight Sentinel, and a live intraday Claude trading desk locked inside deterministic risk floors.
+**记点真东西。** · *Log what's real.*
 
-[![Live Market Pulse](https://img.shields.io/endpoint?url=https://yorklog.me/badges/market_temp.json&style=for-the-badge)](https://yorklog.me/market)
-[![About & Live Site](https://img.shields.io/badge/Website-yorklog.me-FF784F?style=for-the-badge)](https://yorklog.me)
-[![AI Trading Lab](https://img.shields.io/badge/AI_Lab-yorklog.me%2Flab-38BDF8?style=for-the-badge)](https://yorklog.me/lab)
+嗨，我是 York。做了十三年实业，金融 EMBA（SAIF / ASU）。我不写代码，和 Claude 一起搭了一支按 A 股作息轮班的交易团队，把它每天的作息、判断和代码公开记在这里。**不荐股，不带单。**
+
+> *I ran a business for 13 years, hold a Finance EMBA (SAIF · ASU), and don't write code. With Claude I built a team that works the China A-share day shift and night shift, and I keep its schedule, judgments and source code in public. Not investment advice.*
+
+[![今日市场温度](https://img.shields.io/endpoint?url=https://yorklog.me/badges/market_temp.json&style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/market/)
+
+[![今日盘面](https://img.shields.io/badge/%E4%BB%8A%E6%97%A5%E7%9B%98%E9%9D%A2-yorklog.me-FF4D3D?style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/market/) [![全维数据](https://img.shields.io/badge/%E5%85%A8%E7%BB%B4%E6%95%B0%E6%8D%AE-yorklog.me-FF4D3D?style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/metrics/) [![交易方法](https://img.shields.io/badge/%E4%BA%A4%E6%98%93%E6%96%B9%E6%B3%95-yorklog.me-FF4D3D?style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/method/) [![AI 实验室](https://img.shields.io/badge/AI%20%E5%AE%9E%E9%AA%8C%E5%AE%A4-yorklog.me-FF4D3D?style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/lab/) [![社群](https://img.shields.io/badge/%E7%A4%BE%E7%BE%A4-yorklog.me-FF4D3D?style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/community/)
 
 ---
 
-### 🎬 最新视频 · Latest Video
+## 一支 Claude 团队，跟着 A 股的作息轮班
+
+| 北京时间 | 环节 | 谁在干 | 干什么 |
+|---|---|---|---|
+| 收盘后 | 数据底座 | 程序 | 行情、龙虎榜、公告、研报落库，双源对账，缺口自愈 |
+| 00:10 起 | 夜链 | Claude | 主线研判场 → 裁决庭，产出次日作战计划（夜里不下买单） |
+| 07:30 | 隔夜哨兵 | Claude | 外盘与夜间公告落到具体对象，修打法表 |
+| 08:40 / 11:50 | 盘中作战台 | Claude | 常驻会话接事件流、当场下指令；程序先过风控快核 |
+| 尾盘与收盘 | 对账 | 程序 | 每笔指令、没买的机会、判断对错逐一记账 |
+
+程序干脏活（287 个本地作业，不花模型额度），Claude 做判断（每个判断带数据来源和证伪条件）。现在是**记账模式**：指令记成模拟成交，不连接任何券商。
+
+## 最新视频
 
 - **《Claude 交易室》第 1 集 · 7 个 AI 轮班盯 A 股** — [YouTube Shorts](https://youtu.be/qintzweOb04)（2:37 动画 · AI engineering demo, not investment advice）· 国内 B站 / 抖音 / 小红书 / 视频号搜「York笔记」
 
-### Open-Source Flagship
+## 开源：`claude-trading-desk`
 
-| Repository | What's Inside | License |
+| 仓库 | 里面有什么 | 许可 |
 | :--- | :--- | :--- |
-| **[`YorkLog/claude-trading-desk`](https://github.com/YorkLog/claude-trading-desk)** | China A-share AI trading research & intraday desk built on Claude: full system source, 5 MCP servers, 20 skill packs, scheduled-task workflows, method & case library. Bring your own accounts and market data. | AGPL-3.0 + Commercial |
+| **[`YorkLog/claude-trading-desk`](https://github.com/YorkLog/claude-trading-desk)** | 系统运行的核心代码都在：抓数、读数、风控快核、指令账、对账、调度、推送；5 个 MCP 服务（220 个工具）、20 个投研技能包、定时任务工作流、数据库迁移与方法案例库。**没有随仓库提供**：同花顺 iFinD 行情接口（留了同名占位）、测试、内部决策档案；需要自备行情数据账号。 | AGPL-3.0 + 商业授权 |
 
-### Public Web Workbench (`yorklog.me`)
+## 官网 [yorklog.me](https://yorklog.me)
 
-- **关于 York · 首页**：[https://yorklog.me](https://yorklog.me)
-- **今日盘面驾驶舱**：[https://yorklog.me/market](https://yorklog.me/market)（国家队 7 只宽基 ETF 净申购 · 隔夜美股传导 · 09:25 开盘历史统计 · 产业链轮动与龙虎榜生态）
-- **AI 实验室**：[https://yorklog.me/lab](https://yorklog.me/lab)（24h 系统交互拆解 · 三本账 21 套短线龙头战法 · 百万行十大口诀自测墙 · 废案墓碑馆）
-- **盘面全维数据**：[https://yorklog.me/metrics](https://yorklog.me/metrics)（近两月真实动态走势曲线 · 半导体/CPO/国产算力/机器人核心赛道 20 日资金雷达）
+- **[今日盘面](https://yorklog.me/market/)**：收盘后更新的市场温度、涨跌停、主线题材与资金流向
+- **[全维数据](https://yorklog.me/metrics/)**：近两月走势曲线与核心赛道的 20 日资金雷达
+- **[交易方法](https://yorklog.me/method/)**：这支 Claude 团队怎么判断、怎么下指令、风控底线是什么
+- **[AI 实验室](https://yorklog.me/lab/)**：一天 24 小时的系统作息拆解、走过的弯路与废案
+- **[社群](https://yorklog.me/community/)**：怎么找到我、怎么交流
 
 ---
 
-## ☕ 请 York 和四只熬夜 Claude 喝杯咖啡
+## 支持
 
-看板、系统源码、20 套投研 Skill 和 5 个 MCP Server 都敞开免费放在这里——你完全可以白嫖到底。不过机器每天跑 280+ 项全市场清洗、后台四只橘色 Claude 日夜加班盯盘，算力和咖啡账单是真金白银在走。
+系统源码、20 套投研技能和 5 个 MCP 服务都免费公开。机器每天跑 287 个本地作业，Claude 轮班的订阅和算力是实打实的开销。
 
-如果这里某段代码正好替你挡过一次回撤、或者省了半个月踩坑时间，顺手点颗 **Star**，或者请工作室喝杯冰美式给算力续电；觉得一般，关掉继续看盘就行。
+如果这里某段代码替你省过时间，点个 **Star** 就够了；想多支持一点，下面两个入口。
 
 <table>
   <tr>
