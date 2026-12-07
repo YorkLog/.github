@@ -6,9 +6,9 @@
 
 **记点真东西。** · *Log what's real.*
 
-嗨，我是 York。做了十三年实业，金融 EMBA（SAIF / ASU）。我不写代码，和 Claude 一起搭了一支按 A 股作息轮班的交易团队，把它每天的作息、判断和代码公开记在这里。**不荐股，不带单。**
+嗨，我是 York。做了十三年实业，高金 EMBA（SAIF·ASU）。我不写代码，和 Claude 一起搭了一支按 A 股作息轮班的交易团队，把它每天的作息、判断和代码公开记在这里。**不荐股，不带单。**
 
-> *I ran a business for 13 years, hold a Finance EMBA (SAIF · ASU), and don't write code. With Claude I built a team that works the China A-share day shift and night shift, and I keep its schedule, judgments and source code in public. Not investment advice.*
+> *I ran a business for 13 years, hold an EMBA from SAIF · ASU, and don't write code. With Claude I built a team that works the China A-share day shift and night shift, and I keep its schedule, judgments and source code in public. Not investment advice.*
 
 [![今日市场温度](https://img.shields.io/endpoint?url=https://yorklog.me/badges/market_temp.json&style=for-the-badge&labelColor=0B0C0E)](https://yorklog.me/market/)
 
@@ -45,6 +45,13 @@
 - **[交易方法](https://yorklog.me/method/)**：这支 Claude 团队怎么判断、怎么下指令、风控底线是什么
 - **[AI 实验室](https://yorklog.me/lab/)**：一天 24 小时的系统作息拆解、走过的弯路与废案
 - **[社群](https://yorklog.me/community/)**：怎么找到我、怎么交流
+
+## 技术交流群（免费 · 飞书）
+
+想聊这套 Claude 团队怎么搭、怎么分工、怎么让它天天稳定干活，来群里问。群里不聊个股和买卖点。
+
+<a href="https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=840j98e0-5ef3-4830-a3fc-1983fff8c0b8"><img src="https://raw.githubusercontent.com/YorkLog/claude-trading-desk/main/docs/assets/qr-feishu-group.png" width="180" alt="飞书扫码加入 York笔记 · AI 技术交流群"></a><br>
+<sub>[用飞书打开，加入「York笔记 · AI 技术交流群」](https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=840j98e0-5ef3-4830-a3fc-1983fff8c0b8)</sub>
 
 ---
 
