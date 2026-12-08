@@ -34,7 +34,7 @@
 - **第 2 集 · 凌晨 1 点，49 个 AI 在查明天的 A 股主线** — [YouTube](https://youtu.be/wWjhjHG7gAw)
 - **第 3 集 · 一个上午，我的 AI 放过了 827 次买点** — [YouTube](https://youtu.be/gxwecrHklWQ)
 - **第 4 集 · 我的 AI 交易团队，每周日要上秤** — [YouTube](https://youtu.be/-a8GVueBH40)
-- **每个交易日两更：早上 Claude 晨会，晚上 Claude 复盘** — 最新：[12 月 8 日 Claude 晨会](https://youtu.be/_Z2RG6g5kbw)
+- **每个交易日两更：早上 Claude 晨会，晚上 Claude 复盘** — 最新：[12 月 8 日 Claude 晨会](https://youtu.be/_Z2RG6g5kbw) · [12 月 8 日 Claude 复盘](https://youtu.be/C8frhg2pbVA)
 
 国内平台：B站、抖音、小红书、视频号，名字都是「York笔记」。
 
