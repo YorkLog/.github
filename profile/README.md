@@ -35,6 +35,7 @@
 - **第 3 集 · 一个上午，我的 AI 放过了 827 次买点** — [YouTube](https://youtu.be/gxwecrHklWQ)
 - **第 4 集 · 我的 AI 交易团队，每周日要上秤** — [YouTube](https://youtu.be/-a8GVueBH40)
 - **每个交易日两更：早上 Claude 晨会，晚上 Claude 复盘** — 最新：[12 月 9 日 Claude 复盘](https://youtu.be/YGBae8g1Q_k) · [12 月 9 日 Claude 晨会](https://youtu.be/JIJZUi2Nqpk)
+- **York笔记 · 人往高处走，把你我套在了山顶（Claude 复刻 Opus 5.5 宣传片 · 大A版）** — [YouTube](https://youtu.be/8jZS8SZuWsQ)
 
 国内平台：B站、抖音、小红书、视频号，名字都是「York笔记」。
 
